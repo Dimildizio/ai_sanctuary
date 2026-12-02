@@ -1,0 +1,14 @@
+[project]
+name = "sanctuary"
+version = "0.1.2"
+description = "Transparency-first observatory for measuring covert coordination between LLM agents."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp==2.2.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
